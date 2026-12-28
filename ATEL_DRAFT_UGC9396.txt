@@ -1,0 +1,22 @@
+Title: Discovery of an Ongoing, Optically Silent Mid-Infrared Nuclear Super-Outburst in the Local LIRG UGC 9396 (PGC 52171) from Direct Pixel-Level unWISE Difference Imaging
+
+Author: Raphael Charriez (Independent Researcher)
+
+Subjects: Infra-Red, AGN, Transients, Tidal Disruption Events
+
+Tweet: Ongoing optically silent nuclear MIR super-outburst discovered in local LIRG UGC 9396 (D=153 Mpc): +532-sigma unWISE monopole (0.27" nuclear), rising monotonically 2020->2024 to -0.76 mag (2.01x W2 flux, L_W2 ~ 10^43 erg/s, E_MIR > 1.3e51 erg). Urgent radio/NIR/X-ray follow-up encouraged!
+
+We report the discovery of an unreported, ongoing, optically obscured nuclear mid-infrared (MIR) super-outburst in the nearby luminous infrared galaxy UGC 9396 (PGC 52171; J2000 RA = 14:35:45.74, Dec = +24:43:32.7, z = 0.03604, D = 153.0 Mpc, log M_* = 11.40, log L_TIR = 44.72 erg/s), identified during a full-sky direct pixel-level unWISE (neo11 minus neo6; 2020-2024 minus 2010-2019) search of 1,282 local HECATE/RBGS galaxies.
+
+1. 14-YEAR FIXED-APERTURE PIXEL-LEVEL LIGHT CURVE:
+Using coverage-weighted annual unWISE coadd differences (allwise, neo1-neo9, neo11) in fixed circular apertures (r = 5.5" and 8.25") to eliminate PSF-fit/orientation artifacts, UGC 9396 remained completely quiescent across 10 consecutive years (2010-2019.5; W1 = 11.19, W2 = 11.05 mag, W1-W2 = +0.14 mag in r = 8.25"). Beginning in 2020, the nuclear 4.6 um flux rose monotonically through the end of the NEOWISE-R mission (MJD_max = 60490.5, 2024 June 29):
+  - 2020 (neo7 - neo6):   dW1 = -0.051 mag, dW2(5.5") = -0.214 mag, d(W1-W2) = +0.163 (1.22x baseline)
+  - 2021 (neo8 - neo7):   dW1 = -0.159 mag, dW2(5.5") = -0.481 mag, d(W1-W2) = +0.322 (1.56x baseline)
+  - 2022 (neo9 - neo8):   dW1 = -0.262 mag, dW2(5.5") = -0.694 mag, d(W1-W2) = +0.432 (1.89x baseline)
+  - 2023-24 (neo11-neo9): dW1 = -0.273 mag, dW2(5.5") = -0.759 mag (-0.651 mag in 8.25"), d(W1-W2) = +0.487 (2.01x baseline)
+
+2. ASTROMETRY, CONTROLS, AND OPTICAL SILENCE:
+In the 4.6 um unWISE (neo11 - neo6) pixel difference image, the excess forms an isolated +532-sigma nuclear monopole (dipole ratio = 0.01) centered 0.27" from the W1 host galaxy nucleus and 0.2" from the nuclear radio source FIRST J143545.7+244332 (14.3 mJy). Three bright field control stars 1.9'-2.6' away on the exact same pixel coadd remained flat (dW2 = +0.016 to +0.037 mag). ALeRCE/ZTF reveals zero nuclear optical alerts within 6" throughout 2018-2026 (the known Type Ia supernova SN 2020mvp / ZTF20abfyriw is located 11.01" off-nuclear in the outer spiral disk and is unrelated).
+
+3. ENERGETICS AND URGENT FOLLOW-UP REQUEST:
+Calibrated unWISE Vega photometry (r = 8.25") yields a 2020-2024 average excess of dF_W1 = +1.70 mJy, dF_W2 = +3.86 mJy (Delta(nu*L_nu)_W2 = 7.0e42 erg/s averaged over 5 yr, reaching ~1.05e43 erg/s in 2023-24), with a hot-dust blackbody temperature T_dust ~ 630 K and a conservative 4.5-year integrated MIR energy E_MIR > 1.3e51 erg (bolometric dust energy ~3e51 erg), exceeding any supernova radiated energy budget. Because the 4.6 um flux was still monotonically rising when NEOWISE-R deorbited in mid-2024, this dust-obscured tidal disruption event (WTP-class obscured TDE) or extreme nuclear accretion ignition is likely near peak luminosity now. Immediate radio (VLA/VLBA comparison against FIRST 14.3 mJy), near-/mid-IR imaging and spectroscopy (Keck/Gemini/JWST), and X-ray (Swift-XRT/Chandra) follow-up are strongly encouraged.

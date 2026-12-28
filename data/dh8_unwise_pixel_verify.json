@@ -1,0 +1,110 @@
+[
+  {
+    "name": "NGC_0034",
+    "prev_ver": "neo7",
+    "n_prev": 199.0,
+    "n_11": 267.0,
+    "apertures": {
+      "5.5\"": {
+        "ratio_w2": 0.9879,
+        "dmag_w2_new": 0.013,
+        "dmag_w1_new": -0.008,
+        "dcol_new": -0.021
+      },
+      "8.25\"": {
+        "ratio_w2": 0.9898,
+        "dmag_w2_new": 0.011,
+        "dmag_w1_new": -0.011,
+        "dcol_new": -0.022
+      },
+      "11.0\"": {
+        "ratio_w2": 0.9907,
+        "dmag_w2_new": 0.01,
+        "dmag_w1_new": -0.011,
+        "dcol_new": -0.021
+      }
+    },
+    "diff_peak_snr": 8.6
+  },
+  {
+    "name": "MCG_m02_51_004",
+    "prev_ver": "neo6",
+    "n_prev": 146.0,
+    "n_11": 257.0,
+    "apertures": {
+      "5.5\"": {
+        "ratio_w2": 1.1312,
+        "dmag_w2_new": -0.134,
+        "dmag_w1_new": -0.035,
+        "dcol_new": 0.099
+      },
+      "8.25\"": {
+        "ratio_w2": 1.095,
+        "dmag_w2_new": -0.099,
+        "dmag_w1_new": -0.025,
+        "dcol_new": 0.074
+      },
+      "11.0\"": {
+        "ratio_w2": 1.0725,
+        "dmag_w2_new": -0.076,
+        "dmag_w1_new": -0.02,
+        "dcol_new": 0.056
+      }
+    },
+    "diff_peak_snr": 57.6
+  },
+  {
+    "name": "NGC_0513",
+    "prev_ver": "neo6",
+    "n_prev": 191.0,
+    "n_11": 305.0,
+    "apertures": {
+      "5.5\"": {
+        "ratio_w2": 1.3085,
+        "dmag_w2_new": -0.292,
+        "dmag_w1_new": -0.226,
+        "dcol_new": 0.066
+      },
+      "8.25\"": {
+        "ratio_w2": 1.2402,
+        "dmag_w2_new": -0.234,
+        "dmag_w1_new": -0.165,
+        "dcol_new": 0.069
+      },
+      "11.0\"": {
+        "ratio_w2": 1.211,
+        "dmag_w2_new": -0.208,
+        "dmag_w1_new": -0.144,
+        "dcol_new": 0.064
+      }
+    },
+    "diff_peak_snr": 435.0
+  },
+  {
+    "name": "CTRL_NGC0034_STAR",
+    "prev_ver": "neo7",
+    "n_prev": 193.0,
+    "n_11": 255.0,
+    "apertures": {
+      "5.5\"": {
+        "ratio_w2": -0.3845,
+        "dmag_w2_new": 3.721,
+        "dmag_w1_new": 2.549,
+        "dcol_new": -1.172
+      },
+      "8.25\"": {
+        "ratio_w2": 0.8354,
+        "dmag_w2_new": 0.195,
+        "dmag_w1_new": 3.598,
+        "dcol_new": 3.402
+      },
+      "11.0\"": {
+        "ratio_w2": 1.2928,
+        "dmag_w2_new": -0.279,
+        "dmag_w1_new": 4.096,
+        "dcol_new": 4.375
+      }
+    },
+    "diff_peak_snr": 2.3
+  }
+]

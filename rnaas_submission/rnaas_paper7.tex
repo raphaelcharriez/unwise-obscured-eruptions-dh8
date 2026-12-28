@@ -1,0 +1,67 @@
+\documentclass[modern]{aastex631}
+
+\shorttitle{Pixel-Level unWISE 2020--2024 Nuclear Outbursts}
+\shortauthors{Charriez}
+
+\begin{document}
+
+\title{An Ongoing Optically Silent Mid-Infrared Nuclear Super-Outburst in the Local LIRG UGC~9396 and Three Additional 2020--2024 Nuclear Dust Echoes from a Direct Pixel-Level unWISE Survey}
+
+\author{Raphael Charriez}
+\affiliation{Independent Researcher}
+
+\begin{abstract}
+Mid-infrared (MIR) surveys uncover dust-obscured tidal disruption events and nuclear turn-ons missed optically, yet published NEOWISE-R searches predate the final 2022--2024 release. We scanned 1,282 local ($D=35$--$200$\,Mpc) HECATE and RBGS galaxies, blindly recovering five known MIR transients (WTP~14adbjsh, AT~2019dsg, SDSS~J1657+2345, IRAS~F01004$-$2237, Mrk~590). Direct pixel-level unWISE (\texttt{neo11}--\texttt{neo6}) checks exposed a final-epoch (\texttt{2024.46}) PSF-fit artifact on resolved galaxies (e.g., NGC~34, flat in circular apertures, dipole $7.14$). Enforcing fixed-aperture pixel brightening and monopole symmetry yields four unreported 2020--2024 eruptions: an ongoing, optically silent super-outburst in LIRG UGC~9396 ($D=153$\,Mpc; $-0.76$\,mag, $+532\sigma$, $0\farcs27$ nuclear, $L_{W2}\approx10^{43}$\,erg\,s$^{-1}$, $E_{\rm MIR}>1.3\times10^{51}$\,erg); optically silent dust echoes in MCG~$-$02-51-004 ($+56\sigma$) and IC~3213 ($+252\sigma$); and a Seyfert-2 turn-on in NGC~513 ($+413\sigma$).
+\end{abstract}
+
+\keywords{Tidal disruption (1696) --- Active galactic nuclei (16) --- Luminous infrared galaxies (946) --- Infrared astronomy (786)}
+
+\section{Introduction and Pixel-Level Artifact Rejection}
+Dust-obscured tidal disruption events (TDEs) and changing-look active galactic nuclei (CL-AGNs) in gas-rich local galaxies are heavily missed by optical surveys, but reprocess nuclear ultraviolet/X-ray radiation into luminous, multi-year $3$--$5\,\mu$m dust echoes \citep{Jiang2021,Masterson2024}. Existing systematic searches \citep[e.g., MIRONG through 2018 and WTP through 2021;][]{Jiang2021,Masterson2024} do not cover the final 2022--2024 NEOWISE-R release \citep{Mainzer2014} prior to spacecraft deorbit in August 2024.
+
+We constructed a two-stage local galaxy survey ($D=35$--$200$\,Mpc, $|b|\ge20^{\circ}$) drawing 1,282 unique luminous infrared galaxies (LIRGs) and massive quiescent galaxies from HECATE \citep{Kovlakas2021} and the IRAS Revised Bright Galaxy Sample \citep{Sanders2003}. Stage~1 scanned 424 galaxies in NEOWISE-R single-exposure photometry, blindly recovering all four injected positive controls (WTP~14adbjsh, AT~2019dsg, SDSS~J1657+2345, IRAS~F01004$-$2237) plus the known CL-AGN Mrk~590 (NGC~863). Crucially, pixel-level cross-checks in Aaron Meisner's full-depth unWISE coadds \citep[\texttt{neo11}, reaching $\mathrm{MJD}_{\max}=60480.7$, vs.\ \texttt{neo6}/\texttt{neo9};][]{Meisner2019} revealed a severe final-epoch (\texttt{2024.46}) \texttt{w2mpro} PSF-fit artifact on bright resolved galaxies: NGC~34 (Mrk~938) exhibited an apparent $-0.37$\,mag catalog jump in June~2024 despite flat circular-aperture flux ($\Delta W2=+0.01$\,mag in $r=5\farcs5$--$11\arcsec$) and a pure dipole residual (ratio $7.14$) in both masked (\texttt{-m}) and unmasked (\texttt{-u}) \texttt{neo11} images.
+
+To immunize our expansion against catalog PSF artifacts, Stage~2 scanned 858 additional full-sky HECATE LIRGs ($\log L_{\rm TIR}\ge44.25$\,erg\,s$^{-1}$) and ultra-massive quiescent galaxies ($\log M_*\ge11.10$, $W1-W2<0.30$) directly in coverage-weighted pixel difference images $I_{2020\text{--}24}=(N_{11}I_{11}-N_6I_6)/(N_{11}-N_6)$ across $r=5\farcs5$ and $8\farcs25$ fixed circular apertures. Requiring $\Delta W2(5\farcs5)\le-0.11$\,mag, $\Delta W2(8\farcs25)\le-0.075$\,mag, $\Delta(W1-W2)\ge+0.03$\,mag, difference peak ${\rm SNR}\ge20\sigma$, and clean monopole morphology (negative-to-positive lobe ratio $<0.35$) rejected NGC~34 cleanly while recovering our genuine 2020--2024 eruptions with zero false positives (Table~\ref{tab:dh8}, Figure~\ref{fig:dh8}).
+
+\section{Four Unreported 2020--2024 Nuclear Mid-Infrared Eruptions}
+
+\textbf{UGC~9396 (PGC~52171; Ongoing Optically Silent Super-Outburst):} A massive local LIRG ($z=0.03604$, $D=153.0$\,Mpc, $\log M_*=11.40$, $\log L_{\rm TIR}=44.72$\,erg\,s$^{-1}$) hosting the nuclear radio source FIRST~J143545.7+244332 ($14.3$\,mJy). Annual unWISE difference imaging (\texttt{allwise}, \texttt{neo1}--\texttt{neo9}, \texttt{neo11}) demonstrates 10\,years of flat quiescence from 2010 to 2019.5 ($W1=11.19$, $W2=11.05$, $W1-W2=+0.14$ in $r=8\farcs25$). Beginning in 2020, UGC~9396 rose monotonically every single year through the end of NEOWISE-R ($\mathrm{MJD}_{\max}=60490.5$, 2024~June~29): $\Delta W2(5\farcs5)=-0.214$\,mag (2020), $-0.481$\,mag (2021), $-0.694$\,mag (2022), and $-0.759$\,mag ($-0.651$\,mag in $8\farcs25$, $2.01\times$ baseline flux, $\Delta[W1-W2]=+0.487$\,mag) in 2023--2024. The $4.6\,\mu$m difference image shows a $+532\sigma$ monopole (dipole ratio $0.01$) centered $0\farcs27$ from the $W1$ nucleus, while three bright control stars $1\farcm9$--$2\farcm6$ away on the exact same coadd remained flat ($\Delta W2=+0.016$ to $+0.037$\,mag). ZTF \citep{Masci2019} detects zero nuclear alerts within $6\arcsec$ (the known Type~Ia SN~2020mvp / ZTF20abfyriw lies $11\farcs01$ off-nuclear in the outer disk). Calibrated $r=8\farcs25$ photometry yields a 2020--2024 average excess $\Delta F_{W1}=+1.70$\,mJy, $\Delta F_{W2}=+3.86$\,mJy ($\Delta[\nu L_\nu]_{W2}=7.0\times10^{42}$\,erg\,s$^{-1}$, reaching $\sim1.05\times10^{43}$\,erg\,s$^{-1}$ in 2023--2024), $T_{\rm dust}\approx630$\,K, and a conservative 4.5-year MIR radiated energy $E_{\rm MIR}>1.3\times10^{51}$\,erg (bolometric dust energy $\sim3\times10^{51}$\,erg), far exceeding any supernova energy budget. Because UGC~9396 was still rising in mid-2024, urgent radio, NIR, and X-ray follow-up is strongly warranted.
+
+\textbf{MCG~$-$02-51-004 (PGC~64373; Optically Silent Dust Echo in a Quiescent Spiral):} An edge-on non-AGN spiral ($D=93.1$\,Mpc) with nine years of purely stellar MIR color ($W1-W2=-0.05$ to $+0.03$ across 2010--2018; nearby star RMS $0.016$\,mag). Starting in late 2019, it brightened smoothly to a 2022.76 peak ($\Delta W2=-0.36$\,mag, $>18\sigma$, $W1-W2=+0.234$, $T_{\rm dust}\approx590$\,K, $\Delta[\nu L_\nu]_{W2}=1.22\times10^{42}$\,erg\,s$^{-1}$) before decaying cleanly back to its 2014 baseline in 2024.31 ($W2=11.322$, $W1-W2=+0.023$). Direct unWISE differencing confirms a $+56\sigma$ monopole (dipole $0.01$) $0\farcs13$ from the nucleus, with zero multi-detection ZTF or X-ray counterparts.
+
+\textbf{IC~3213 (PGC~40042) and NGC~513:} IC~3213 ($z=0.03396$, $D=145.7$\,Mpc) is an E/S0 lenticular exhibiting a $+252\sigma$ nuclear monopole ($0\farcs16$ offset, dipole $0.02$, $\Delta W2=-0.25$\,mag, $T_{\rm dust}\approx814$\,K, $L_{W2}\approx8.0\times10^{42}$\,erg\,s$^{-1}$) across 2019--2024 with zero positive ZTF alerts, coincident with 1eRASS~J122207.4+235207 ($L_X=5.5\times10^{41}$\,erg\,s$^{-1}$) and 2SXPS~187232. By contrast, the Seyfert~2 galaxy NGC~513 ($D=81.3$\,Mpc) remained flat through 2019.56 before undergoing a synchronized optical (ZTF19abytkwz, 30 positive-flux nuclear alerts starting 2019.79) and MIR ($\Delta W2=-0.61$\,mag, $+413\sigma$ monopole, $0\farcs32$ offset, $T_{\rm dust}\approx1135$\,K) turn-on sustained through 2024. Two additional synchronized optical/MIR Seyfert turn-ons (NGC~5674, $+302\sigma$ with ZTF18acuftob; SBS~1428+529, $+80\sigma$ with ZTF20aamzwvf) were also recovered in the same pixel survey.
+
+\begin{deluxetable*}{lccccccc}
+\tablecaption{Pixel-Verified 2020--2024 Nuclear Mid-Infrared Eruptions from unWISE (\texttt{neo11}--\texttt{neo6})\label{tab:dh8}}
+\tablehead{
+\colhead{Galaxy} & \colhead{$D$ (Mpc)} & \colhead{Type} & \colhead{Peak $\Delta W2$} & \colhead{unWISE SNR / Dip} & \colhead{Offset} & \colhead{$T_{\rm dust}$ / $L_{W2}$} & \colhead{ZTF Optical}
+}
+\startdata
+UGC~9396 & 153.0 & LIRG & $-0.76$\,mag (2023--24) & $+532\sigma$ / 0.01 & $0\farcs27$ & $630$\,K / $1.0\times10^{43}$ & Silent (0 nuc.) \\
+MCG~$-$02-51-004 & 93.1 & Quiet Sb & $-0.36$\,mag (2022.8) & $+56\sigma$ / 0.01 & $0\farcs13$ & $590$\,K / $1.2\times10^{42}$ & Silent (0 mult.) \\
+IC~3213 & 145.7 & E/S0 & $-0.25$\,mag (2020--24) & $+252\sigma$ / 0.02 & $0\farcs16$ & $814$\,K / $8.0\times10^{42}$ & Silent (0 pos.) \\
+NGC~513 & 81.3 & Sy2 & $-0.61$\,mag (2021.6) & $+413\sigma$ / 0.00 & $0\farcs32$ & $1135$\,K / $6.0\times10^{42}$ & ZTF19abytkwz (30+) \\
+\enddata
+\tablecomments{Offsets measure the $4.6\,\mu$m difference-image excess centroid relative to the $W1$ host nucleus. Peak $\Delta W2$ values are in $r=5\farcs5$ fixed circular apertures (UGC~9396, IC~3213) or NEOWISE-R seasonal medians confirmed in unWISE circular apertures (MCG~$-$02-51-004, NGC~513). Luminosities $L_{W2}=\Delta(\nu L_\nu)_{4.6\mu{\rm m}}$ are in erg\,s$^{-1}$.}
+\end{deluxetable*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{fig1_dh8_unwise_eruptions.png}
+\caption{14-year mid-IR light curves and direct $4.6\,\mu$m unWISE (\texttt{neo11}--\texttt{neo6}) pixel-difference monopole stamps (with Legacy~DR10 $45\arcsec$ optical insets): (A)~UGC~9396's ongoing, optically silent 2020--2024 super-outburst ($+532\sigma$); (B)~MCG~$-$02-51-004's 2019--2023 optically silent dust echo ($+56\sigma$); and (C)~NGC~513's synchronized optical/MIR turn-on ($+413\sigma$) alongside optically silent IC~3213 ($+252\sigma$). \label{fig:dh8}}
+\end{figure*}
+
+\acknowledgments
+This work uses public data from NEOWISE-R, AllWISE, unWISE (NERSC/\texttt{unwise.me}), HECATE, ZTF/ALeRCE, Legacy Surveys DR10, and eROSITA-DE (eRASS1). Reproducible code and pixel-verified tables are archived at \url{https://github.com/raphaelcharriez/unwise-obscured-eruptions-dh8}.
+
+\begin{thebibliography}{}
+\bibitem[Jiang et al.(2021)]{Jiang2021} Jiang, N., Wang, T., Dou, L., et al.\ 2021, \apjs, 252, 32
+\bibitem[Kovlakas et al.(2021)]{Kovlakas2021} Kovlakas, K., Zezas, A., Andrews, J.~J., et al.\ 2021, \mnras, 506, 1896
+\bibitem[Mainzer et al.(2014)]{Mainzer2014} Mainzer, A., Bauer, J., Cutri, R.~M., et al.\ 2014, \apj, 792, 30
+\bibitem[Masci et al.(2019)]{Masci2019} Masci, F.~J., Laher, R.~R., Rusholme, B., et al.\ 2019, \pasp, 131, 018003
+\bibitem[Masterson et al.(2024)]{Masterson2024} Masterson, M., De, K., Panagiotou, C., et al.\ 2024, \apj, 961, 211
+\bibitem[Meisner et al.(2019)]{Meisner2019} Meisner, A.~M., Lang, D., Schlafly, E.~F., \& Schlegel, D.~J.\ 2019, \pasp, 131, 124504
+\bibitem[Sanders et al.(2003)]{Sanders2003} Sanders, D.~B., Mazzarella, J.~M., Kim, D.-C., et al.\ 2003, \aj, 126, 1607
+\end{thebibliography}
+
+\end{document}
